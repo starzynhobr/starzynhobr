@@ -1,0 +1,60 @@
+name: Refresh DevCity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 7 * * *'
+
+permissions:
+  contents: read
+concurrency: devcity-profile
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/activity.py
+      - name: Render the island when the skyline changes
+        run: |
+          python -m pip install playwright==1.60.0
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y ffmpeg
+          python scripts/render.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: city
+          path: |
+            assets/city.json
+            assets/devcity.gif
+            assets/skyline.txt
+          retention-days: 1
+          if-no-files-found: error
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: city
+          path: assets
+      - name: Publish only updated assets
+        run: |
+          git add assets/devcity.gif assets/city.json assets/skyline.txt
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh DevCity activity"
+          git push origin HEAD:main

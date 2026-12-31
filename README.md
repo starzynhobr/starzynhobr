@@ -4,6 +4,10 @@
   Designing visuals, fixing machines, building apps and experimenting with AI agents.
 </p>
 
+<a href="https://stzlabs.com/devcity"><img src="assets/devcity.gif" width="100%" alt="Explore DevCity, an interactive 3D island where my projects grow with commits, releases and downloads."></a>
+
+<p align="center"><a href="https://stzlabs.com/devcity"><b>Explore DevCity in 3D ↗</b></a> · Click a building to see the project behind it.</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" />
