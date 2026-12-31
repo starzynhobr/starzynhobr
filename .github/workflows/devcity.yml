@@ -10,7 +10,7 @@ concurrency: devcity-profile
 
 jobs:
   render:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -26,9 +26,8 @@ jobs:
       - name: Render the island when the skyline changes
         run: |
           python -m pip install playwright==1.60.0
-          python -m playwright install --with-deps chromium
-          sudo apt-get install -y ffmpeg
-          python scripts/render.py
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          CITY_BROWSER=chrome python scripts/render.py
       - uses: actions/upload-artifact@v4
         with:
           name: city
