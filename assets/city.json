@@ -61,7 +61,7 @@
     },
     {
       "name": "starzynhobr",
-      "language": null,
+      "language": "Python",
       "fork": false,
       "stargazersCount": 0,
       "createdAt": "2022-04-09T00:22:06Z"
@@ -1114,5 +1114,5 @@
       "lastCommitAt": "2026-11-29T00:21:45Z"
     }
   },
-  "collectedAt": "2026-12-31T09:59:10.248988+00:00"
+  "collectedAt": "2026-12-31T10:03:26.384090+00:00"
 }
