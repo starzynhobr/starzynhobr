@@ -133,7 +133,7 @@
       "name": "stzlyrics",
       "language": "Lua",
       "fork": false,
-      "stargazersCount": 0,
+      "stargazersCount": 1,
       "createdAt": "2026-01-16T00:11:50Z"
     },
     {
@@ -154,21 +154,40 @@
   "releases": {
     "gf-ui-editor": [
       {
+        "id": 505780267,
+        "tag": "v0.9.12",
+        "publishedAt": "2026-12-31T19:57:00Z",
+        "assets": [
+          {
+            "name": "GF-UI-Editor-Setup-0.9.12.exe",
+            "downloadCount": 1
+          },
+          {
+            "name": "GF-UI-Editor-Setup.exe",
+            "downloadCount": 6
+          },
+          {
+            "name": "release-notes.json",
+            "downloadCount": 2
+          }
+        ]
+      },
+      {
         "id": 497266952,
         "tag": "v0.9.11",
         "publishedAt": "2026-12-25T11:44:44Z",
         "assets": [
           {
             "name": "GF-UI-Editor-Setup-0.9.11.exe",
-            "downloadCount": 7
+            "downloadCount": 8
           },
           {
             "name": "GF-UI-Editor-Setup.exe",
-            "downloadCount": 16
+            "downloadCount": 17
           },
           {
             "name": "release-notes.json",
-            "downloadCount": 9
+            "downloadCount": 10
           }
         ]
       },
@@ -1011,17 +1030,55 @@
     ],
     "stzlyrics-python": [
       {
+        "id": 505991904,
+        "tag": "v2.1.1",
+        "publishedAt": "2027-01-01T00:57:10Z",
+        "assets": [
+          {
+            "name": "latest.json",
+            "downloadCount": 7
+          },
+          {
+            "name": "STZLyrics-Setup.exe",
+            "downloadCount": 4
+          },
+          {
+            "name": "STZLyrics_2.1.1_x64-setup.exe",
+            "downloadCount": 2
+          }
+        ]
+      },
+      {
+        "id": 505896996,
+        "tag": "v2.1.0",
+        "publishedAt": "2026-12-31T22:32:10Z",
+        "assets": [
+          {
+            "name": "latest.json",
+            "downloadCount": 6
+          },
+          {
+            "name": "STZLyrics-Setup.exe",
+            "downloadCount": 2
+          },
+          {
+            "name": "STZLyrics_2.1.0_x64-setup.exe",
+            "downloadCount": 1
+          }
+        ]
+      },
+      {
         "id": 499910654,
         "tag": "v2.0.0",
         "publishedAt": "2026-12-27T19:13:13Z",
         "assets": [
           {
             "name": "latest.json",
-            "downloadCount": 19
+            "downloadCount": 25
           },
           {
             "name": "STZLyrics-Setup.exe",
-            "downloadCount": 6
+            "downloadCount": 8
           },
           {
             "name": "STZLyrics_2.0.0_x64-setup.exe",
@@ -1098,8 +1155,8 @@
   },
   "repoActivity": {
     "gf-ui-editor": {
-      "activeDays": 8,
-      "lastCommitAt": "2026-12-25T11:44:31Z"
+      "activeDays": 9,
+      "lastCommitAt": "2026-12-31T19:56:35Z"
     },
     "stz-downloader": {
       "activeDays": 9,
@@ -1114,5 +1171,5 @@
       "lastCommitAt": "2026-11-29T00:21:45Z"
     }
   },
-  "collectedAt": "2026-12-31T10:03:26.384090+00:00"
+  "collectedAt": "2027-01-01T15:50:44.589311+00:00"
 }
